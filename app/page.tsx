@@ -177,8 +177,8 @@ export default function Page() {
                   in each direction. No network exists and no coin is offered.
                 </p>
                 <p>
-                  <a className="link" href="https://menhir.erslabs.net" rel="noopener">
-                    menhir.erslabs.net
+                  <a className="link" href="https://menhir-network.com" rel="noopener">
+                    menhir-network.com
                   </a>
                 </p>
               </div>
