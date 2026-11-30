@@ -142,6 +142,48 @@ export default function Page() {
           </div>
 
           <div className="plates">
+            <article className="plate plate-menhir">
+              <div className="wrap plate-inner">
+                <header>
+                  <h3>Menhir</h3>
+                  <p className="plate-meta">Prototype on a private test chain, measured</p>
+                </header>
+                <p className="plate-lede">
+                  A coin built for the quantum era. Fork of Bitcoin Core where coins are spent with stateless
+                  hash-based signatures (SLH-DSA, FIPS 205), so no elliptic curve is reachable from the ledger.
+                  Outputs that are not post-quantum are rejected by consensus from the first block.
+                </p>
+                <dl className="plate-stats">
+                  <div>
+                    <dd>16,224</dd>
+                    <dt>bytes in one signature, against 64 for Schnorr</dt>
+                  </div>
+                  <div>
+                    <dd>237</dd>
+                    <dt>payments in a full block of 4,000,000 weight units</dt>
+                  </div>
+                  <div>
+                    <dd>66/66</dd>
+                    <dt>NIST ACVP vectors passed</dt>
+                  </div>
+                  <div>
+                    <dd>0</dd>
+                    <dt>elliptic curves reachable from the ledger</dt>
+                  </div>
+                </dl>
+                <p className="plate-foot">
+                  The price is size, so the prototype measures what a signature that large costs before any capacity
+                  decision is taken: 253.59 µs to verify and 278.83 ms to sign one payment, and 100/100 signatures cross-checked with OpenSSL
+                  in each direction. No network exists and no coin is offered.
+                </p>
+                <p>
+                  <a className="link" href="https://menhir.erslabs.net" rel="noopener">
+                    menhir.erslabs.net
+                  </a>
+                </p>
+              </div>
+            </article>
+
             <article className="plate plate-f1">
               <div className="wrap plate-inner">
                 <header>

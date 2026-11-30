@@ -884,6 +884,10 @@ a {
   line-height: 1.35;
 }
 
+.plate-menhir .plate-stats {
+  border-top-color: var(--fg);
+}
+
 .plate-capline {
   background: var(--bg-2);
 }
