@@ -145,7 +145,7 @@ export default function Page() {
             <article className="plate plate-f1">
               <div className="wrap plate-inner">
                 <header>
-                  <h3>F1 Ultimate</h3>
+                  <h3>OVERCUT</h3>
                   <p className="plate-meta">In development since November 2026, v0.7.1</p>
                 </header>
                 <p className="plate-lede">
@@ -178,8 +178,8 @@ export default function Page() {
                   e2e tests.
                 </p>
                 <p>
-                  <a className="link" href="https://f1.erslabs.net" rel="noopener">
-                    f1.erslabs.net
+                  <a className="link" href="https://overcut.erslabs.net" rel="noopener">
+                    overcut.erslabs.net
                   </a>
                 </p>
               </div>
