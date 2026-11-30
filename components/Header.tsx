@@ -11,6 +11,18 @@ const LINKS = [
   { href: '#writing', label: 'Writing' },
 ]
 
+// Logo letters: resting width and weight, and the inverted values shown on hover.
+const MARK = [
+  { c: 'E', w: 150, wt: 800, hw: 72, hwt: 500 },
+  { c: 'R', w: 150, wt: 800, hw: 82, hwt: 500 },
+  { c: 'S', w: 150, wt: 800, hw: 94, hwt: 500 },
+  { c: 'C', w: 112, wt: 500, hw: 150, hwt: 800 },
+  { c: 'O', w: 100, wt: 500, hw: 150, hwt: 800 },
+  { c: 'D', w: 90, wt: 500, hw: 150, hwt: 800 },
+  { c: 'E', w: 80, wt: 500, hw: 150, hwt: 800 },
+  { c: 'R', w: 72, wt: 500, hw: 150, hwt: 800 },
+]
+
 export default function Header({ email }: { email: string }) {
   const [open, setOpen] = useState(false)
   const [theme, setTheme] = useState<'dark' | 'light'>('dark')
@@ -39,11 +51,19 @@ export default function Header({ email }: { email: string }) {
     <header className="site-header">
       <div className="wrap header-row">
         <a href="#top" className="wordmark" aria-label="ERScoder, Enrique Rubio, back to top">
-          <span className="wordmark-type" aria-hidden="true">
-            ERS
-          </span>
-          <span className="wordmark-sign" aria-hidden="true">
-            coder
+          <span className="wm-row" aria-hidden="true">
+            <span className="wm-clip">
+              {MARK.map((l, i) => (
+                <span
+                  key={i}
+                  className="wm-l"
+                  style={{ '--i': i, '--w': l.w, '--wt': l.wt, '--hw': l.hw, '--hwt': l.hwt } as React.CSSProperties}
+                >
+                  {l.c}
+                </span>
+              ))}
+            </span>
+            <span className="wm-dot" />
           </span>
         </a>
         <button

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next'
-import { Anybody, Hanken_Grotesk, JetBrains_Mono, Mrs_Saint_Delafield } from 'next/font/google'
+import { Anybody, Hanken_Grotesk, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
 
 const display = Anybody({
@@ -10,7 +10,6 @@ const display = Anybody({
 })
 const sans = Hanken_Grotesk({ subsets: ['latin'], display: 'swap', variable: '--font-sans' })
 const mono = JetBrains_Mono({ subsets: ['latin'], display: 'swap', variable: '--font-mono' })
-const script = Mrs_Saint_Delafield({ subsets: ['latin'], weight: '400', display: 'swap', variable: '--font-script' })
 
 const title = 'Enrique Rubio - Software Lead, AI-augmented engineering'
 const description =
@@ -58,7 +57,7 @@ const themeScript = `try{var t=localStorage.getItem('theme');if(t==='light'||t==
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable} ${script.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }} />
