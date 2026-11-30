@@ -38,8 +38,13 @@ export default function Header({ email }: { email: string }) {
   return (
     <header className="site-header">
       <div className="wrap header-row">
-        <a href="#top" className="wordmark" aria-label="Enrique Rubio, back to top">
-          ERS
+        <a href="#top" className="wordmark" aria-label="ERScoder, Enrique Rubio, back to top">
+          <span className="wordmark-type" aria-hidden="true">
+            ERS
+          </span>
+          <span className="wordmark-sign" aria-hidden="true">
+            coder
+          </span>
         </a>
         <button
           type="button"
